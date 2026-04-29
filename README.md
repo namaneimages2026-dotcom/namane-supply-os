@@ -1,73 +1,83 @@
-# React + TypeScript + Vite
+# Namane Supply OS v1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Vite + React + TypeScript website and operating-system style front-end for **Namane Supply**, a Johannesburg-based CO2 laser cutting and engraving studio focused on non-metal fabrication.
 
-Currently, two official plugins are available:
+## Positioning
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Namane Supply provides precision CO2 manufacturing services for:
+- Leather tags, patches, and labels
+- Acrylic signage
+- MDF and plywood product components
+- Prototyping and short-run production
+- Sustainability-focused fabrication and education
 
-## React Compiler
+### Service boundaries
+- No metal cutting
+- No fiber laser services
+- No CNC routing
+- No UV printing
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Supported materials:
+- Leather
+- MDF
+- Plywood
+- Acrylic
+- Fabric
+- Glass engraving only
+- Slate engraving
 
-## Expanding the ESLint configuration
+## Features in v1
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Premium industrial public-facing homepage with business-ready sections
+- Service catalog with realistic descriptions
+- Quote workflow visualization from request to delivery
+- Internal OS-style production dashboard mock with job status cards
+- Sustainability strategy section and waste-reduction narrative
+- CO2 laser education simulator UI (expandable for backend integration)
+- Market segmentation section for target industries
+- Detailed quote request form scaffold
+- Production context and commercial terms embedded in UI:
+  - Bed size: 900mm x 1200mm
+  - Retail minimum: R250
+  - B2B minimum: R500
+  - Setup/design fee: R150–R350
+  - Custom design: R350/hour
+- Retainer packages:
+  - Starter: R4,500/month for 300 minutes
+  - Growth: R9,800/month for 850 minutes
+  - Production: R18,000/month for 1,600 minutes with priority turnaround
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Getting started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Build for production:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
 ```
+
+Preview build:
+
+```bash
+npm run preview
+```
+
+## Tech stack
+
+- Vite
+- React
+- TypeScript (strict)
+- CSS (clean global + component sectioning)
+
+## Roadmap
+
+- Backend quote submission endpoint + file upload storage
+- Client portal authentication and live order tracking
+- Dynamic simulation engine with validated cut/engrave parameter models
+- Real production metrics, throughput, and queue forecasting
+- Admin controls for pricing, retainers, and workflow automation
+- ERP integrations for procurement, inventory, and invoicing
