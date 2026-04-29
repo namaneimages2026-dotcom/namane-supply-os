@@ -1,0 +1,366 @@
+/* Laser Simulator Styles */
+
+.laser-simulator {
+  padding: 2rem;
+  background: #fafafa;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+.simulator-header {
+  margin-bottom: 2rem;
+}
+
+.simulator-header h2 {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem 0;
+  color: #1a1a1a;
+}
+
+.simulator-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+.simulator-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+}
+
+.scenario-selector {
+  background: white;
+  border-radius: 6px;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  height: fit-content;
+}
+
+.scenario-selector h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.scenario-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.scenario-button {
+  background: #f5f5f5;
+  border: 2px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.9rem;
+}
+
+.scenario-button:hover {
+  background: #efefef;
+  border-color: #d0d0d0;
+}
+
+.scenario-button.active {
+  background: #1a1a1a;
+  color: white;
+  border-color: #1a1a1a;
+}
+
+.scenario-title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.scenario-material {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  text-transform: capitalize;
+}
+
+.simulator-content {
+  background: white;
+  border-radius: 6px;
+  padding: 2rem;
+  border: 1px solid #e0e0e0;
+}
+
+.welcome-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #666;
+}
+
+.welcome-state h3 {
+  margin-top: 0;
+  color: #1a1a1a;
+}
+
+.welcome-state p {
+  margin: 0.5rem 0;
+}
+
+.scenario-detail {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.scenario-detail h3 {
+  font-size: 1.3rem;
+  margin: 0 0 1rem 0;
+}
+
+.scenario-detail .goal {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+}
+
+.learning-points {
+  background: #f0f7ff;
+  border-left: 4px solid #3b82f6;
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.learning-points h4 {
+  margin: 0 0 0.75rem 0;
+}
+
+.learning-points ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.learning-points li {
+  margin-bottom: 0.5rem;
+}
+
+/* Control Panel */
+
+.control-panel {
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #e0e0e0;
+}
+
+.control-panel h3 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.1rem;
+}
+
+.control-group {
+  margin-bottom: 1.5rem;
+}
+
+.control-group label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.control-group input[type="range"] {
+  margin: 0.5rem 0;
+  cursor: pointer;
+  width: 100%;
+}
+
+.control-group select {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.control-group .hint {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.25rem;
+}
+
+.control-group.toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.control-group.toggles label {
+  flex-direction: row;
+  align-items: center;
+  font-weight: 400;
+}
+
+.control-group.toggles input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+.run-simulation-btn {
+  width: 100%;
+  padding: 1rem;
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.2s;
+}
+
+.run-simulation-btn:hover {
+  background: #333;
+}
+
+/* Training Feedback */
+
+.training-feedback {
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 2rem;
+  border: 1px solid #e0e0e0;
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.results-header h3 {
+  margin: 0;
+}
+
+.quality-score {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: white;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.training-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 4px;
+  border-left: 4px solid #1a1a1a;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.result-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.result-card h4 {
+  margin: 0 0 1rem 0;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #666;
+}
+
+.metric-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.result-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.warnings-section,
+.recommendations-section {
+  background: white;
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #ef4444;
+}
+
+.recommendations-section {
+  border-left-color: #10b981;
+}
+
+.warnings-section h4,
+.recommendations-section h4 {
+  margin: 0 0 1rem 0;
+  color: #1a1a1a;
+}
+
+.warnings-list,
+.recommendations-list {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.warnings-list li,
+.recommendations-list li {
+  margin-bottom: 0.5rem;
+  color: #666;
+}
+
+.safety-note {
+  background: #fef3c7;
+  border: 1px solid #fcd34d;
+  border-radius: 4px;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #78350f;
+}
+
+@media (max-width: 768px) {
+  .simulator-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scenario-selector {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+
+  .scenario-list {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .scenario-button {
+    flex: 1;
+    min-width: 140px;
+  }
+}
