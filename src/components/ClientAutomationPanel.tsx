@@ -1,15 +1,14 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import type { ClientMessage } from "../types";
 import { readSnapshot } from "../lib/store";
+import React from "react";
 
 export const ClientAutomationPanel: React.FC = () => {
-  const [messages, setMessages] = useState<ClientMessage[]>([]);
-  const [filter, setFilter] = useState<"all" | "draft" | "sent">("all");
-
-  useEffect(() => {
+  const [messages] = React.useState<ClientMessage[]>(() => {
     const snapshot = readSnapshot();
-    setMessages(snapshot.messages);
-  }, []);
+    return snapshot.messages;
+  });
+  const [filter, setFilter] = React.useState<"all" | "draft" | "sent">("all");
 
   const handleSendMessage = (messageId: string) => {
     setMessages((prev) =>

@@ -1,15 +1,11 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import type { AIInsight } from "../types";
 import { generateInsights, getInsightSeverityColor } from "../lib/aiInsights";
+import React from "react";
 
 export const AIInsightsPanel: React.FC = () => {
-  const [insights, setInsights] = useState<AIInsight[]>([]);
-  const [filter, setFilter] = useState<"all" | "critical" | "warning" | "opportunity">("all");
-
-  useEffect(() => {
-    const allInsights = generateInsights();
-    setInsights(allInsights);
-  }, []);
+  const [insights] = React.useState<AIInsight[]>(() => generateInsights());
+  const [filter, setFilter] = React.useState<"all" | "critical" | "warning" | "opportunity">("all");
 
   const filteredInsights = insights.filter((insight) => {
     if (filter === "all") return true;

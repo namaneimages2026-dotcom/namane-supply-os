@@ -1,22 +1,9 @@
-import { useState, useEffect } from "react";
 import { readSnapshot } from "../lib/store";
 import { getRevenueMetrics } from "../lib/revenue";
+import React from "react";
 
 export const OperationsDashboard: React.FC = () => {
-  const [stats, setStats] = useState({
-    totalJobs: 0,
-    jobsInProduction: 0,
-    awaitingDeposit: 0,
-    readyForCollection: 0,
-    totalQuotedValue: 0,
-    outstandingDeposits: 0,
-    balanceOutstanding: 0,
-    totalMachineHours: 0,
-    completedJobs: 0,
-    reorderOpportunities: 0,
-  });
-
-  useEffect(() => {
+  const [stats] = React.useState(() => {
     const snapshot = readSnapshot();
     const metrics = getRevenueMetrics(snapshot);
 
@@ -37,7 +24,7 @@ export const OperationsDashboard: React.FC = () => {
       (j) => j.status === "completed"
     ).length;
 
-    setStats({
+    return {
       totalJobs,
       jobsInProduction,
       awaitingDeposit,
@@ -48,8 +35,8 @@ export const OperationsDashboard: React.FC = () => {
       totalMachineHours: metrics.totalMachineHours,
       completedJobs,
       reorderOpportunities,
-    });
-  }, []);
+    };
+  });
 
   const zar = new Intl.NumberFormat("en-ZA", {
     style: "currency",
