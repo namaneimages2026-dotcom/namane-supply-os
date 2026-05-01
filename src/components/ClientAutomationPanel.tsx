@@ -1,10 +1,9 @@
-import { useState } from "react";
 import type { ClientMessage } from "../types";
 import { readSnapshot } from "../lib/store";
 import React from "react";
 
 export const ClientAutomationPanel: React.FC = () => {
-  const [messages] = React.useState<ClientMessage[]>(() => {
+  const [messages, setMessages] = React.useState<ClientMessage[]>(() => {
     const snapshot = readSnapshot();
     return snapshot.messages;
   });

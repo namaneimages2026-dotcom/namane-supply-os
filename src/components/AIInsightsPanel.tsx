@@ -1,4 +1,3 @@
-import { useState } from "react";
 import type { AIInsight } from "../types";
 import { generateInsights, getInsightSeverityColor } from "../lib/aiInsights";
 import React from "react";

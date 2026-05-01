@@ -1,4 +1,5 @@
 import './App.css'
+import { OperationsDashboard } from './components/OperationsDashboard'
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
 
         <div className="nav-links">
           <a href="#services">Services</a>
+          <a href="#factory-os">Factory OS</a>
           <a href="#materials">Materials</a>
           <a href="#quote">Quote</a>
         </div>
@@ -20,14 +22,14 @@ function App() {
           <h1>Precision builds scale.</h1>
 
           <p className="intro">
-            Namane Supply is a CO₂ laser cutting and engraving studio focused on
+            Namane Supply is a CO2 laser cutting and engraving studio focused on
             leather tags, acrylic signage, wood products, branding components,
             and short-run fabrication for creators, fashion brands, events, and businesses.
           </p>
 
           <div className="actions">
             <a href="#quote">Request a Quote</a>
-            <a href="#services" className="secondary">View Services</a>
+            <a href="#factory-os" className="secondary">Open Factory OS</a>
           </div>
         </div>
 
@@ -37,7 +39,7 @@ function App() {
           <div className="spec-list">
             <div className="spec">
               <span>Machine</span>
-              <strong>CO₂ Laser</strong>
+              <strong>CO2 Laser</strong>
             </div>
 
             <div className="spec">
@@ -56,6 +58,18 @@ function App() {
             </div>
           </div>
         </aside>
+      </section>
+
+      <section id="factory-os" className="section">
+        <div className="section-heading">
+          <h2>Factory OS</h2>
+          <p>
+            Operations Dashboard, AI Insights, Client Automation, revenue KPIs,
+            and the workflow board are now wired into the live app.
+          </p>
+        </div>
+
+        <OperationsDashboard />
       </section>
 
       <section id="services" className="section">
@@ -86,7 +100,7 @@ function App() {
           <article className="card">
             <h3>Wood & MDF</h3>
             <p>
-              Laser-cut décor, packaging inserts, engraved boards, display units,
+              Laser-cut decor, packaging inserts, engraved boards, display units,
               wall pieces, and prototype parts.
             </p>
           </article>
@@ -154,7 +168,7 @@ function App() {
       </section>
 
       <footer className="footer">
-        © Namane Supply. CO₂ laser cutting and engraving for non-metal materials.
+        © Namane Supply. CO2 laser cutting and engraving for non-metal materials.
       </footer>
     </main>
   )

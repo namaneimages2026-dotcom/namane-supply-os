@@ -1,6 +1,10 @@
 import { readSnapshot } from "../lib/store";
 import { getRevenueMetrics } from "../lib/revenue";
+import { AIInsightsPanel } from "./AIInsightsPanel";
+import { ClientAutomationPanel } from "./ClientAutomationPanel";
+import { WorkflowBoard } from "./WorkflowBoard";
 import React from "react";
+import "./Panels.css";
 
 export const OperationsDashboard: React.FC = () => {
   const [stats] = React.useState(() => {
@@ -86,6 +90,12 @@ export const OperationsDashboard: React.FC = () => {
         </div>
 
         <div className="metric-card revenue">
+          <h3>Awaiting Deposit</h3>
+          <div className="metric-value">{stats.awaitingDeposit}</div>
+          <p>Jobs waiting on payment confirmation</p>
+        </div>
+
+        <div className="metric-card revenue">
           <h3>Balance Outstanding</h3>
           <div className="metric-value">
             {zar.format(stats.balanceOutstanding)}
@@ -115,6 +125,10 @@ export const OperationsDashboard: React.FC = () => {
       <div className="dashboard-footer">
         <p>Last updated: {new Date().toLocaleTimeString()}</p>
       </div>
+
+      <WorkflowBoard />
+      <AIInsightsPanel />
+      <ClientAutomationPanel />
     </section>
   );
 };
