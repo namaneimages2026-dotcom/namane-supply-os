@@ -1,6 +1,6 @@
-# React + TypeScript + Vite
+# Namane Supply Factory OS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Namane Supply Factory OS is a Vite + React + TypeScript production dashboard for a Johannesburg CO2 laser cutting and engraving studio. It combines operations workflow, AI insights, client automation, laser simulation, and revenue tracking for factory-style manufacturing.
 
 Currently, two official plugins are available:
 

@@ -5,7 +5,7 @@ function App() {
   return (
     <main className="site">
       <nav className="nav">
-        <div className="brand">Namane Supply</div>
+        <div className="brand">Namane Supply Factory OS</div>
 
         <div className="nav-links">
           <a href="#services">Services</a>
@@ -22,9 +22,10 @@ function App() {
           <h1>Precision builds scale.</h1>
 
           <p className="intro">
-            Namane Supply is a CO2 laser cutting and engraving studio focused on
-            leather tags, acrylic signage, wood products, branding components,
-            and short-run fabrication for creators, fashion brands, events, and businesses.
+            Namane Supply Factory OS is a CO2 laser cutting and engraving studio
+            operating system built for laser production work in leather, acrylic,
+            wood, signage, and short-run fabrication for creators, fashion brands,
+            events, and fast-moving business workflows.
           </p>
 
           <div className="actions">
@@ -168,7 +169,7 @@ function App() {
       </section>
 
       <footer className="footer">
-        © Namane Supply. CO2 laser cutting and engraving for non-metal materials.
+        © Namane Supply Factory OS. CO2 laser cutting and engraving for non-metal materials.
       </footer>
     </main>
   )
