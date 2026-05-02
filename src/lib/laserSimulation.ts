@@ -73,9 +73,8 @@ export const runLaserSimulation = (
   }
 
   // Burn risk calculation
-  let burnRisk = 0;
   const baselineBurn = material.burnRiskLevel === "high" ? 40 : material.burnRiskLevel === "medium" ? 25 : 10;
-  burnRisk = Math.min(
+  let burnRisk = Math.min(
     100,
     baselineBurn +
       (effectivePower - 50) * 0.5 + // high power increases burn
@@ -189,7 +188,7 @@ export const runLaserSimulation = (
   const machineCost = (productionTimeMinutes / 60) * MACHINE_RATE_PER_HOUR;
 
   // Quality score (0–100)
-  let qualityScore = 100;
+  let qualityScore: number;
   if (input.operation === "cut") {
     qualityScore = Math.round(
       (cutThroughChance * 0.4 +

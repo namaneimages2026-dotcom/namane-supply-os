@@ -37,7 +37,7 @@ export interface QueueOperation {
     | "CREATE_INVOICE"
     | "UPDATE_INVOICE_STATUS"
     | "SEND_CLIENT_MESSAGE";
-  payload: Record<string, any>;
+  payload: Record<string, unknown>;
   timestamp: string;
   completed: boolean;
 }

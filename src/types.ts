@@ -181,6 +181,14 @@ export interface AppSnapshot {
   invoices: Invoice[];
   messages: ClientMessage[];
   scans: Scan[];
-  queue: any[];
+  queue: QueueOperation[];
   analytics: AnalyticsSnapshot;
+}
+
+export interface QueueOperation {
+  id: string;
+  type: string;
+  payload: Record<string, unknown>;
+  timestamp: string;
+  completed: boolean;
 }
